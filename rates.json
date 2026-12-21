@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "currencies": [
     {
       "code": "USD",
       "quantity": 1,
-      "rateFormated": "2.5857",
-      "diffFormated": "0.0004",
-      "rate": 2.5857,
+      "rateFormated": "2.5851",
+      "diffFormated": "0.0006",
+      "rate": 2.5851,
       "name": "აშშ დოლარი",
-      "diff": -0.0004,
-      "date": "2026-12-17T17:01:09.828Z",
-      "validFromDate": "2026-12-18T00:00:00.000Z"
+      "diff": -0.0006,
+      "date": "2026-12-18T17:01:11.885Z",
+      "validFromDate": "2026-12-19T00:00:00.000Z"
     },
     {
       "code": "TRY",
       "quantity": 1,
-      "rateFormated": "0.0504",
-      "diffFormated": "0.0000",
-      "rate": 0.0504,
+      "rateFormated": "0.0503",
+      "diffFormated": "0.0001",
+      "rate": 0.0503,
       "name": "თურქული ლირა",
-      "diff": 0,
-      "date": "2026-12-17T17:01:09.828Z",
-      "validFromDate": "2026-12-18T00:00:00.000Z"
+      "diff": -0.0001,
+      "date": "2026-12-18T17:01:11.885Z",
+      "validFromDate": "2026-12-19T00:00:00.000Z"
     },
     {
       "code": "UAH",
       "quantity": 10,
-      "rateFormated": "0.5705",
-      "diffFormated": "0.0001",
-      "rate": 0.5705,
+      "rateFormated": "0.5715",
+      "diffFormated": "0.0010",
+      "rate": 0.5715,
       "name": "უკრაინული გრივნა",
-      "diff": 0.0001,
-      "date": "2026-12-17T17:01:09.828Z",
-      "validFromDate": "2026-12-18T00:00:00.000Z"
+      "diff": 0.001,
+      "date": "2026-12-18T17:01:11.885Z",
+      "validFromDate": "2026-12-19T00:00:00.000Z"
     },
     {
       "code": "INR",
       "quantity": 100,
-      "rateFormated": "2.8015",
-      "diffFormated": "0.0066",
-      "rate": 2.8015,
+      "rateFormated": "2.8002",
+      "diffFormated": "0.0013",
+      "rate": 2.8002,
       "name": "ინდური რუპია",
-      "diff": -0.0066,
-      "date": "2026-12-17T17:01:09.828Z",
-      "validFromDate": "2026-12-18T00:00:00.000Z"
+      "diff": -0.0013,
+      "date": "2026-12-18T17:01:11.885Z",
+      "validFromDate": "2026-12-19T00:00:00.000Z"
     }
   ]
 }
