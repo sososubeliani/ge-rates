@@ -1,16 +1,16 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "currencies": [
     {
       "code": "USD",
       "quantity": 1,
       "rateFormated": "2.5843",
-      "diffFormated": "0.0003",
+      "diffFormated": "0.0000",
       "rate": 2.5843,
       "name": "აშშ დოლარი",
-      "diff": -0.0003,
-      "date": "2026-12-22T17:01:04.959Z",
-      "validFromDate": "2026-12-23T00:00:00.000Z"
+      "diff": 0,
+      "date": "2026-12-23T17:01:07.278Z",
+      "validFromDate": "2026-12-24T00:00:00.000Z"
     },
     {
       "code": "TRY",
@@ -20,30 +20,30 @@
       "rate": 0.0502,
       "name": "თურქული ლირა",
       "diff": 0,
-      "date": "2026-12-22T17:01:04.959Z",
-      "validFromDate": "2026-12-23T00:00:00.000Z"
+      "date": "2026-12-23T17:01:07.278Z",
+      "validFromDate": "2026-12-24T00:00:00.000Z"
     },
     {
       "code": "UAH",
       "quantity": 10,
-      "rateFormated": "0.5719",
-      "diffFormated": "0.0008",
-      "rate": 0.5719,
+      "rateFormated": "0.5742",
+      "diffFormated": "0.0023",
+      "rate": 0.5742,
       "name": "უკრაინული გრივნა",
-      "diff": 0.0008,
-      "date": "2026-12-22T17:01:04.959Z",
-      "validFromDate": "2026-12-23T00:00:00.000Z"
+      "diff": 0.0023,
+      "date": "2026-12-23T17:01:07.278Z",
+      "validFromDate": "2026-12-24T00:00:00.000Z"
     },
     {
       "code": "INR",
       "quantity": 100,
-      "rateFormated": "2.7853",
-      "diffFormated": "0.0125",
-      "rate": 2.7853,
+      "rateFormated": "2.7833",
+      "diffFormated": "0.0020",
+      "rate": 2.7833,
       "name": "ინდური რუპია",
-      "diff": -0.0125,
-      "date": "2026-12-22T17:01:04.959Z",
-      "validFromDate": "2026-12-23T00:00:00.000Z"
+      "diff": -0.002,
+      "date": "2026-12-23T17:01:07.278Z",
+      "validFromDate": "2026-12-24T00:00:00.000Z"
     }
   ]
 }
