@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "currencies": [
     {
       "code": "USD",
       "quantity": 1,
-      "rateFormated": "2.5843",
-      "diffFormated": "0.0000",
-      "rate": 2.5843,
+      "rateFormated": "2.5849",
+      "diffFormated": "0.0006",
+      "rate": 2.5849,
       "name": "აშშ დოლარი",
-      "diff": 0,
-      "date": "2026-12-23T17:01:07.278Z",
-      "validFromDate": "2026-12-24T00:00:00.000Z"
+      "diff": 0.0006,
+      "date": "2026-12-24T17:01:08.918Z",
+      "validFromDate": "2026-12-25T00:00:00.000Z"
     },
     {
       "code": "TRY",
       "quantity": 1,
-      "rateFormated": "0.0502",
-      "diffFormated": "0.0000",
-      "rate": 0.0502,
+      "rateFormated": "0.0501",
+      "diffFormated": "0.0001",
+      "rate": 0.0501,
       "name": "თურქული ლირა",
-      "diff": 0,
-      "date": "2026-12-23T17:01:07.278Z",
-      "validFromDate": "2026-12-24T00:00:00.000Z"
+      "diff": -0.0001,
+      "date": "2026-12-24T17:01:08.918Z",
+      "validFromDate": "2026-12-25T00:00:00.000Z"
     },
     {
       "code": "UAH",
       "quantity": 10,
-      "rateFormated": "0.5742",
-      "diffFormated": "0.0023",
-      "rate": 0.5742,
+      "rateFormated": "0.5748",
+      "diffFormated": "0.0006",
+      "rate": 0.5748,
       "name": "უკრაინული გრივნა",
-      "diff": 0.0023,
-      "date": "2026-12-23T17:01:07.278Z",
-      "validFromDate": "2026-12-24T00:00:00.000Z"
+      "diff": 0.0006,
+      "date": "2026-12-24T17:01:08.918Z",
+      "validFromDate": "2026-12-25T00:00:00.000Z"
     },
     {
       "code": "INR",
       "quantity": 100,
-      "rateFormated": "2.7833",
-      "diffFormated": "0.0020",
-      "rate": 2.7833,
+      "rateFormated": "2.7814",
+      "diffFormated": "0.0019",
+      "rate": 2.7814,
       "name": "ინდური რუპია",
-      "diff": -0.002,
-      "date": "2026-12-23T17:01:07.278Z",
-      "validFromDate": "2026-12-24T00:00:00.000Z"
+      "diff": -0.0019,
+      "date": "2026-12-24T17:01:08.918Z",
+      "validFromDate": "2026-12-25T00:00:00.000Z"
     }
   ]
 }
