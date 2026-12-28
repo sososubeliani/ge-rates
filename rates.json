@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "currencies": [
     {
       "code": "USD",
       "quantity": 1,
-      "rateFormated": "2.5849",
-      "diffFormated": "0.0006",
-      "rate": 2.5849,
+      "rateFormated": "2.5863",
+      "diffFormated": "0.0014",
+      "rate": 2.5863,
       "name": "აშშ დოლარი",
-      "diff": 0.0006,
-      "date": "2026-12-24T17:01:08.918Z",
-      "validFromDate": "2026-12-25T00:00:00.000Z"
+      "diff": 0.0014,
+      "date": "2026-12-25T17:01:10.925Z",
+      "validFromDate": "2026-12-26T00:00:00.000Z"
     },
     {
       "code": "TRY",
       "quantity": 1,
       "rateFormated": "0.0501",
-      "diffFormated": "0.0001",
+      "diffFormated": "0.0000",
       "rate": 0.0501,
       "name": "თურქული ლირა",
-      "diff": -0.0001,
-      "date": "2026-12-24T17:01:08.918Z",
-      "validFromDate": "2026-12-25T00:00:00.000Z"
+      "diff": 0,
+      "date": "2026-12-25T17:01:10.925Z",
+      "validFromDate": "2026-12-26T00:00:00.000Z"
     },
     {
       "code": "UAH",
       "quantity": 10,
-      "rateFormated": "0.5748",
-      "diffFormated": "0.0006",
-      "rate": 0.5748,
+      "rateFormated": "0.5772",
+      "diffFormated": "0.0024",
+      "rate": 0.5772,
       "name": "უკრაინული გრივნა",
-      "diff": 0.0006,
-      "date": "2026-12-24T17:01:08.918Z",
-      "validFromDate": "2026-12-25T00:00:00.000Z"
+      "diff": 0.0024,
+      "date": "2026-12-25T17:01:10.925Z",
+      "validFromDate": "2026-12-26T00:00:00.000Z"
     },
     {
       "code": "INR",
       "quantity": 100,
-      "rateFormated": "2.7814",
-      "diffFormated": "0.0019",
-      "rate": 2.7814,
+      "rateFormated": "2.7829",
+      "diffFormated": "0.0015",
+      "rate": 2.7829,
       "name": "ინდური რუპია",
-      "diff": -0.0019,
-      "date": "2026-12-24T17:01:08.918Z",
-      "validFromDate": "2026-12-25T00:00:00.000Z"
+      "diff": 0.0015,
+      "date": "2026-12-25T17:01:10.925Z",
+      "validFromDate": "2026-12-26T00:00:00.000Z"
     }
   ]
 }
